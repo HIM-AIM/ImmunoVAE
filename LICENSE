@@ -1,0 +1,74 @@
+ImmunoVAE Academic and Non-Commercial Research License
+
+Copyright (c) 2026 Center for AI and Intelligent Medicine, Hangzhou Institute of Medicine, Chinese Academy of Sciences (HIM-CAS)
+
+1. Scope
+
+This license covers all ImmunoVAE source code in this repository, including
+training, inference and feature extraction scripts, and all pretrained model
+weights in checkpoints/ (collectively, the "Materials"). The restrictions
+below also apply to modified versions of the Materials, including fine-tuned
+weights. Third-party materials are subject to Section 6.
+
+2. Permitted Use
+
+Subject to these terms, HIM-CAS grants nonprofit academic institutions and
+nonprofit universities a limited, non-exclusive, non-transferable and
+non-sublicensable license to copy, run and modify the Materials internally
+solely for non-commercial scientific research, teaching and reproduction of
+published research results. Faculty, students and staff may exercise these
+rights only on behalf of an eligible institution for these purposes. All
+rights not expressly granted are reserved.
+
+3. Prohibited Commercial Use
+
+No commercial use, direct or indirect, is permitted under this license.
+Prohibited uses include, without limitation:
+
+- Any use by, for or on behalf of a for-profit entity, including internal
+  research and development, evaluation and proof-of-concept work.
+- Commercial drug, vaccine or neoantigen discovery or development.
+- Offering or integrating the Materials or their outputs into commercial
+  products or services, including APIs, SaaS platforms and cloud services.
+- Using the code, model weights or their outputs to train, fine-tune,
+  distill or otherwise develop any commercial derivative model.
+
+Clinical or diagnostic applications, including patient care and treatment
+decisions, are prohibited even when no fee is charged.
+
+4. No Redistribution and Attribution
+
+Without prior written permission from HIM-CAS, you may not redistribute,
+resell, sublicense, rehost, publish or otherwise make the Materials or
+modified versions available to third parties, in whole or in part. Retain
+all copyright and license notices in permitted copies. This license does
+not limit rights independently granted under applicable law or the hosting
+platform's terms.
+
+All academic use requires citation of the ImmunoVAE paper (Briefings in
+Bioinformatics, 2026). Include the citation in all resulting publications,
+reports, presentations and teaching materials. You may report scientific
+findings without distributing the Materials.
+
+5. Commercial Licensing
+
+Commercial use requires a separate written license from HIM-CAS in advance.
+For commercial licensing or collaboration, contact xiaolinli@ieee.org.
+
+6. Third-Party Data Notice
+
+Third-party public benchmark data in data/, including EL, IEDB, BigMHC,
+GBM and TESLA data, remain subject to their original sources' licenses,
+terms, access restrictions and attribution requirements. This license grants
+no additional rights to those data or to third-party software or models.
+Users are responsible for complying with all applicable third-party terms.
+
+7. Disclaimer and Limitation of Liability
+
+THE SOFTWARE AND MODEL WEIGHTS ARE PROVIDED "AS IS", WITHOUT ANY EXPRESS
+OR IMPLIED WARRANTY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE, ACCURACY OR NON-INFRINGEMENT. THEY ARE FOR RESEARCH
+AND TEACHING ONLY. TO THE MAXIMUM EXTENT PERMITTED BY LAW, HIM-CAS, THE
+AUTHORS AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY CLAIM, LOSS, DAMAGE
+OR OTHER LIABILITY ARISING FROM USE OF OR INABILITY TO USE THE MATERIALS
+OR THEIR OUTPUTS, INCLUDING CLINICAL, DIAGNOSTIC OR COMMERCIAL CONSEQUENCES.
